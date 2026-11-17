@@ -29,37 +29,47 @@
 
 /* The F() below is a trick to be able to get the face as well as its name */
 
+/* Ability to count steps if the accelerometer board is installed. */
+#ifdef I2C_SERCOM
+#define HAS_STEP_COUNT_FACE 1
+#define MOVEMENT_STEP_COUNTER_FACE(F) F(step_counter)
+#else
+#define HAS_STEP_COUNT_FACE 0
+#define MOVEMENT_STEP_COUNTER_FACE(F)
+#endif
+
 #define PRIMARY_FACES(F) \
     F(stock_clock) \
-    F(alarm) \
+    F(step_counter) \
+    F(salat) \
+    F(world_clock2) \
     F(fast_stopwatch) \
     F(countdown) \
     F(sunrise_sunset) \
     F(solar_time) \
-    F(moon_phase)
+    F(moon_phase) \
 
 #define SECONDARY_FACES(F) \
-    F(totp_lfs) \
-    F(tomato) \
+    F(alarm) \
+    F(alarm) \
+    F(totp) \
     F(tunes) \
     F(probability) \
     F(wordle) \
     F(counter) \
-    F(tennis)
 
 #define TERTIARY_FACES(F) \
     F(settings) \
     F(set_time) \
     F(page_ordering) \
     F(temperature_display) \
-    F(pin) \
     F(voltage) \
+    F(lis2dw_monitor) \
+    F(light_sensor) \
     F(rtccount) \
     F(finetune) \
-    F(nanosec) \
-    F(firmware_flasher) \
-    F(ir_rx) \
-    F(ir_tx)
+    F(nanosec)
+
 
 
 /* Determines the intensity of the led colors
@@ -109,6 +119,11 @@
  * 3: 5 seconds
  */
 #define MOVEMENT_DEFAULT_LED_DURATION 1
+
+/* Sets when steps are counted while on other watch faces. */
+#define MOVEMENT_DEFAULT_COUNT_STEPS MOVEMENT_SC_OFF
+#define MOVEMENT_STEP_COUNT_START 5
+#define MOVEMENT_STEP_COUNT_END 22
 
 /* Optionally debounce button presses (disable by default).
  * A value of 4 is a good starting point if you have issues

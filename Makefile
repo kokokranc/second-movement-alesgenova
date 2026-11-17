@@ -83,6 +83,7 @@ INCLUDES += \
   -I./lib/TOTP \
   -I./lib/chirpy_tx \
   -I./lib/base64 \
+  -I./lib/embedded_pedometer \
   -I./watch-library/shared/watch \
   -I./watch-library/shared/driver \
   -I./watch-library/shared/utils \
@@ -111,6 +112,7 @@ SRCS += \
   ./lib/TOTP/TOTP.c \
   ./lib/chirpy_tx/chirpy_tx.c \
   ./lib/base64/base64.c \
+  ./lib/embedded_pedometer/count_steps.c \
   ./watch-library/shared/driver/thermistor_driver.c \
   ./watch-library/shared/utils/serial_frame.c \
   ./watch-library/shared/watch/watch_common_buzzer.c \

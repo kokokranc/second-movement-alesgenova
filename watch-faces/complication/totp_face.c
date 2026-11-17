@@ -68,8 +68,8 @@ typedef struct {
 #include "totp_face.secrets.h"
 #else
 static totp_t credentials[] = {
-    CREDENTIAL(2F, "JBSWY3DPEHPK3PXP", SHA1, 30),
-    CREDENTIAL(AAC, "JBSWY3DPEHPK3PXP", SHA1, 30),
+    CREDENTIAL(MA, "V7CHNDRMGS6ANONR3Z3RBDQV3WC5AGMY", SHA1, 30),
+    CREDENTIAL(SE, "JGDINHYUK4H6RFC4TATQHBFXSTQ7WK7V", SHA1, 30),
 };
 #endif
 

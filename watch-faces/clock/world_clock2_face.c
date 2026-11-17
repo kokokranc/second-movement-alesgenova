@@ -372,6 +372,8 @@ static bool _settings_loop(movement_event_t event, world_clock2_state_t *state)
             state->show_zone_name = !state->show_zone_name;
             _settings_display(event, state);
             break;
+        case EVENT_MODE_BUTTON_DOWN:
+            break;
         case EVENT_MODE_BUTTON_UP:
             _exit_settings_mode(event, state);
             _beep(BEEP_BUTTON);
