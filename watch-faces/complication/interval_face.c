@@ -63,11 +63,11 @@ typedef enum {
 //      4. full rounds (0 = no limit)
 //      5. cooldown seconds
 // Work time and break time: positive number = seconds, negative number = minutes
-static const int8_t _default_timers[6][5] = {{0, 40, 20, 0, 0},
+static const int8_t _default_timers[6][5] = {{0, -25, -5, 4, -25},
+                                            {0, 40, 20, 0, 0},
                                             {0, 45, 15, 0, 0},
-                                            {10, 20, 10, 8, 10},
+                                            {0, 10, 5, 3, 10},
                                             {0, 35, 0, 0, 0},
-                                            {0, -25, -5, 0, 0},
                                             {0, -20, -5, 0, 0}};
 
 static const uint8_t _intro_segdata[4][2] = {{1, 8}, {0, 8}, {0, 7}, {1, 7}};

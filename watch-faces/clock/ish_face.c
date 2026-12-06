@@ -49,6 +49,7 @@ static bool ish_face_should_update(ish_face_state_t *state, watch_date_time_t da
 // Updates the display with the current vague time and date
 static void ish_face_update_display(ish_face_state_t *state, watch_date_time_t date_time) {
     char buf[8];
+    char date_buf[3];
     uint8_t hour = date_time.unit.hour;
     uint8_t minute = date_time.unit.minute;
     // Support 12/24h mode
@@ -102,10 +103,12 @@ static void ish_face_update_display(ish_face_state_t *state, watch_date_time_t d
     while (len < 5) buf[len++] = ' ';
     buf[len] = '\0';
     
-    watch_display_text_with_fallback(WATCH_POSITION_TOP, "ISH", "SH");
+    snprintf(date_buf, sizeof(date_buf), "%2d", date_time.unit.day);
+    watch_display_text_with_fallback(WATCH_POSITION_TOP_LEFT, watch_utility_get_long_weekday(date_time), watch_utility_get_weekday(date_time));
+    watch_display_text(WATCH_POSITION_TOP_RIGHT, date_buf);
     watch_display_text(WATCH_POSITION_BOTTOM, buf);
     watch_set_colon();
-    watch_display_text(WATCH_POSITION_SECONDS, "  ");
+    watch_display_text(WATCH_POSITION_SECONDS, "SH");
 }
 
 // Start the tick-tock animation for low power mode

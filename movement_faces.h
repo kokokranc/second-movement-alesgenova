@@ -94,4 +94,5 @@
 #include "tennis_face.h"
 #include "salat_face.h"
 #include "step_counter_face.h"
+#include "virtual_pet_face.h"
 // New includes go above this line.

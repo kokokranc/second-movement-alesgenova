@@ -42,29 +42,34 @@
     F(stock_clock) \
     F(step_counter) \
     F(salat) \
+    F(ish) \
+    F(close_enough) \
     F(world_clock2) \
+    F(interval) \
     F(fast_stopwatch) \
     F(countdown) \
+    F(days_since) \
     F(sunrise_sunset) \
     F(solar_time) \
     F(moon_phase) \
 
+
 #define SECONDARY_FACES(F) \
-    F(alarm) \
-    F(alarm) \
+    F(counter) \
+    F(virtual_pet) \
     F(totp) \
     F(tunes) \
     F(probability) \
     F(wordle) \
-    F(counter) \
 
 #define TERTIARY_FACES(F) \
     F(settings) \
     F(set_time) \
+    F(alarm) \
+    F(alarm) \
     F(page_ordering) \
     F(temperature_display) \
     F(voltage) \
-    F(lis2dw_monitor) \
     F(light_sensor) \
     F(rtccount) \
     F(finetune) \
@@ -101,7 +106,7 @@
 /* Set the timeout before switching to low energy mode
  * Valid values are:
  * 0: Never
- * 1: 10 minutes
+ * 1: 2 minutes
  * 2: 1 hour
  * 3: 2 hours
  * 4: 6 hours
@@ -109,7 +114,7 @@
  * 6: 1 day
  * 7: 7 days
  */
-#define MOVEMENT_DEFAULT_LOW_ENERGY_INTERVAL 2
+#define MOVEMENT_DEFAULT_LOW_ENERGY_INTERVAL 1
 
 /* Set the led duration
  * Valid values are:
@@ -118,7 +123,7 @@
  * 2: 3 seconds
  * 3: 5 seconds
  */
-#define MOVEMENT_DEFAULT_LED_DURATION 1
+#define MOVEMENT_DEFAULT_LED_DURATION 2
 
 /* Sets when steps are counted while on other watch faces. */
 #define MOVEMENT_DEFAULT_COUNT_STEPS MOVEMENT_SC_OFF

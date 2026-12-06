@@ -88,7 +88,7 @@ uint16_t face_to_page[MOVEMENT_NUM_FACES]; // i-th el. is the page_index for fac
 bool watch_face_status[MOVEMENT_NUM_FACES]; // i-th el. indicates if face i is enabled
 void * watch_face_contexts[MOVEMENT_NUM_FACES];
 watch_date_time_t scheduled_tasks[MOVEMENT_NUM_FACES];
-const int32_t movement_le_inactivity_deadlines[8] = {INT_MAX, 600, 3600, 7200, 21600, 43200, 86400, 604800};
+const int32_t movement_le_inactivity_deadlines[8] = {INT_MAX, 120, 3600, 7200, 21600, 43200, 86400, 604800};
 const int16_t movement_timeout_inactivity_deadlines[4] = {60, 120, 300, 1800};
 const uint8_t movement_step_count_disable_delay_sec = 5;
 

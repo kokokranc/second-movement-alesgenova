@@ -177,7 +177,7 @@ static void low_energy_setting_display(uint8_t subsecond) {
                 watch_display_text(WATCH_POSITION_BOTTOM, " Never");
                 break;
             case 1:
-                watch_display_text(WATCH_POSITION_BOTTOM, "10n&in");
+                watch_display_text(WATCH_POSITION_BOTTOM, " 2 min");
                 break;
             case 2:
                 watch_display_text(WATCH_POSITION_BOTTOM, "1 hour");

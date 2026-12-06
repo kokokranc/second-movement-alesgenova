@@ -69,4 +69,5 @@ SRCS += \
   ./watch-faces/complication/tennis_face.c \
   ./watch-faces/complication/salat_face.c \
   ./watch-faces/complication/step_counter_face.c \
+  ./watch-faces/complication/virtual_pet_face.c \
 # New watch faces go above this line.
