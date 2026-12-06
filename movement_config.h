@@ -39,6 +39,7 @@
 #endif
 
 #define PRIMARY_FACES(F) \
+    F(lcd_mapping) \
     F(stock_clock) \
     F(step_counter) \
     F(salat) \
